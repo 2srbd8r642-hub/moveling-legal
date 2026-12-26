@@ -191,6 +191,12 @@ h2{font-size:clamp(30px,4.4vw,52px);line-height:1.05;letter-spacing:-.03em;font-
 .prem{background:var(--card);border:2px solid var(--ink);border-radius:32px;box-shadow:0 7px 0 var(--ink);padding:40px;display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:40px}
 .price{font-size:64px;font-weight:900;letter-spacing:-.04em;line-height:1}
 .price small{font-size:17px;font-weight:600;color:var(--mute);letter-spacing:0;display:block;margin-top:8px}
+.plans{display:grid;gap:12px}
+.pl{display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:baseline;border:2px solid var(--ink);border-radius:20px;padding:14px 18px;background:var(--card)}
+.pl.best{background:var(--gold);box-shadow:0 4px 0 var(--ink)}
+.pl b{font-size:18px}.pl span{font-size:28px;font-weight:900;letter-spacing:-.03em;text-align:right}
+.pl small{font-size:13px;font-weight:600;color:var(--mute);letter-spacing:0;margin-left:6px}
+.pl em{grid-column:1/-1;font-style:normal;font-size:13px;font-weight:600;color:var(--mute)}
 .ul{list-style:none;padding:0;display:grid;gap:12px}
 .ul li::before{content:"✓";display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--gold);border:2px solid var(--ink);font-size:13px;font-weight:900;margin-right:12px}
 @media(max-width:860px){.prem{grid-template-columns:1fr;padding:28px}}
@@ -200,11 +206,15 @@ h2{font-size:clamp(30px,4.4vw,52px);line-height:1.05;letter-spacing:-.03em;font-
 <h2>Gratuit pour jouer. Premium pour aller plus loin.</h2>
 <p class="lead">Moveling est gratuit jusqu'au niveau 44. Essaie-le avant d'acheter quoi que ce soit.</p>
 <div class="prem">
-<div><div class="price">12,99 €<small>Un seul achat, pas d'abonnement.</small></div>
-<p style="margin-top:22px"><a class="btn gold" href="#telecharger">Essayer gratuitement</a></p></div>
-<ul class="ul"><li>Plus de limite de niveau</li><li>Créer et personnaliser ta tribu</li><li>Un 2e Totémi qui grandit en parallèle</li><li>Archives de saison et statistiques détaillées</li><li>Cartes à partager et couleurs du Totémi</li></ul>
+<div><div class="plans">
+<div class="pl"><b>Mensuel</b><span>2,99 €<small>/ mois</small></span></div>
+<div class="pl best"><b>Annuel</b><span>19,99 €<small>/ an</small></span><em>Soit 1,67 € par mois</em></div>
+<div class="pl"><b>À vie</b><span>49,99 €<small>au lancement, puis 59,99 €</small></span><em>Un seul paiement, pour toujours</em></div>
 </div>
-<p class="fam" style="margin-top:16px">Achat via l'App Store. Restauration possible depuis les Réglages.</p>
+<p style="margin-top:22px"><a class="btn gold" href="#telecharger">Essayer gratuitement</a></p></div>
+<ul class="ul"><li>Plus de limite de niveau</li><li>Créer et personnaliser ta tribu</li><li>Un 2e Totémi qui grandit en parallèle</li><li>Archives de saison et statistiques détaillées</li><li>Cartes à partager et couleurs du Totémi</li><li>Coach : séance du jour et plan d'entraînement</li></ul>
+</div>
+<p class="fam" style="margin-top:16px">Paiement via l'App Store. Abonnements à renouvellement automatique, résiliables à tout moment dans les réglages de ton compte Apple. Restauration possible depuis les Réglages.</p>
 </div></section>
 
 <style>
@@ -222,7 +232,7 @@ h2{font-size:clamp(30px,4.4vw,52px);line-height:1.05;letter-spacing:-.03em;font-
 <div class="eyebrow">La différence</div>
 <h2>Pas un tableau de bord de plus.</h2>
 <div class="diff">
-<div class="col us"><h3>Moveling</h3><ul><li>Un compagnon qui éclot avec tes efforts</li><li>Des duels de tribu chaque semaine</li><li>Gratuit jusqu'au niveau 44</li><li>Un seul achat, jamais d'abonnement</li><li>Pas de pub, tes pas restent sur ton iPhone</li></ul></div>
+<div class="col us"><h3>Moveling</h3><ul><li>Un compagnon qui éclot avec tes efforts</li><li>Des duels de tribu chaque semaine</li><li>Gratuit jusqu'au niveau 44</li><li>Au mois, à l'année ou à vie, sans pub</li><li>Pas de pub, tes pas restent sur ton iPhone</li></ul></div>
 <div class="col them"><h3>Les apps de sport classiques</h3><ul><li>Des chiffres, des courbes, rien d'autre</li><li>On s'entraîne seul dans son coin</li><li>Un abonnement dès le premier mois</li><li>Des publicités entre deux séances</li></ul></div>
 </div></div></section></div>
 
@@ -239,7 +249,7 @@ details p{margin-top:12px;color:var(--mute)}
 <h2>Questions fréquentes.</h2>
 <div class="faq">
 <details><summary>C'est quoi un Totémi ?</summary><p>C'est ton compagnon virtuel. Il naît d'un œuf et grandit grâce à tes pas et à tes séances de sport. En tribu, c'est lui qui combat pour ton équipe pendant les duels.</p></details>
-<details><summary>Moveling est-il vraiment gratuit ?</summary><p>Oui, jusqu'au niveau 44. Au-delà, un achat unique de 12,99 € débloque Premium. Il n'y a pas d'abonnement.</p></details>
+<details><summary>Moveling est-il vraiment gratuit ?</summary><p>Oui, jusqu'au niveau 44. Au-delà, Premium se prend au mois (2,99 €), à l'année (19,99 €) ou à vie (49,99 € au lancement, puis 59,99 €). Les abonnements se renouvellent automatiquement et se résilient à tout moment depuis ton compte Apple.</p></details>
 <details><summary>Que faut-il pour jouer ?</summary><p>Un iPhone pour l'instant : Moveling lit tes pas et tes séances dans Santé. La version Android arrive bientôt sur Google Play.</p></details>
 <details><summary>Que deviennent mes données de santé ?</summary><p>Tes pas restent sur ton iPhone. Moveling n'envoie que ce qu'il faut pour faire fonctionner le jeu et les tribus. Moveling n'est pas un dispositif médical.</p></details>
 <details><summary>Comment fonctionne une tribu ?</summary><p>Tu rejoins une tribu avec un code d'invitation (la créer est une option Premium) : elle compte jusqu'à 6 joueurs. Chaque semaine, votre tribu affronte une autre tribu.</p></details>
